@@ -1,0 +1,1584 @@
+[
+  {
+    "id": "s01",
+    "num": "01",
+    "cluster": "I",
+    "clusterName": "ANE Foundations",
+    "title": "Old Testament & Ancient Near Eastern (ANE) Context",
+    "subtitle": "Canaanite, Mesopotamian, and Israelite textual strata",
+    "era": "c. 2000–300 BCE",
+    "languages": [
+      "Hebrew",
+      "Aramaic",
+      "Ugaritic",
+      "Akkadian"
+    ],
+    "overview": "The Hebrew Bible took shape inside a shared Levantine and Mesopotamian cultural matrix—borrowing, inverting, and polemicizing against Canaanite (Ugaritic), Babylonian, and Assyrian literature rather than emerging in isolation.",
+    "strata": [
+      {
+        "heading": "Source & Redaction Layers",
+        "detail": "Scholars distinguish Yahwist (J), Elohist (E), Deuteronomistic (D), and Priestly (P) traditions to explain duplicate narratives, theological tensions, and shifting divine names."
+      },
+      {
+        "heading": "Divine Council (bene ha-elohim)",
+        "detail": "Early passages such as Deuteronomy 32:8–9 (LXX/Dead Sea Scrolls) and Psalm 82 depict a heavenly assembly structurally parallel to El’s council in the Ugaritic texts."
+      },
+      {
+        "heading": "Three-Tiered Cosmos",
+        "detail": "Waters above a solid vault (raqia/firmament), a flat inhabited earth anchored on pillars, and the subterranean realm of the dead (Sheol)."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Period",
+        "Approx. Era",
+        "Key Literary Development"
+      ],
+      "rows": [
+        [
+          "Bronze Age",
+          "c. 2000–1200 BCE",
+          "Sumerian, Akkadian, and Ugaritic mythic corpora"
+        ],
+        [
+          "Monarchic Period",
+          "c. 1000–586 BCE",
+          "Early Israelite epic, J/E/D traditions, classical prophecy"
+        ],
+        [
+          "Exilic & Persian",
+          "586–332 BCE",
+          "Priestly (P) redaction, Torah compilation, post-exilic edits"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s02",
+        "label": "Gods, Pantheons & Chaoskampf (02)"
+      },
+      {
+        "targetId": "s09",
+        "label": "Dead Sea Scrolls & Qumran (09)"
+      },
+      {
+        "targetId": "s17",
+        "label": "Egyptian Cosmology & the Duat (17)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Genesis 1–11",
+        "Psalm 82",
+        "Deuteronomy 32 (LXX/DSS)",
+        "Ugaritic Baal Cycle"
+      ],
+      "youtubeChannels": [
+        "Yale Courses — Intro to the Old Testament (Christine Hayes)",
+        "ESOTERICA (Dr. Justin Sledge)",
+        "ReligionForBreakfast"
+      ],
+      "archives": [
+        "Internet Sacred Text Archive",
+        "New Oxford Annotated Bible (NRSV) reference"
+      ]
+    }
+  },
+  {
+    "id": "s02",
+    "num": "02",
+    "cluster": "I",
+    "clusterName": "ANE Foundations",
+    "title": "Gods, Pantheons & Chaoskampf",
+    "subtitle": "Storm-god combat and the ordering of primordial chaos",
+    "era": "c. 1800–500 BCE",
+    "languages": [
+      "Akkadian",
+      "Ugaritic",
+      "Hebrew"
+    ],
+    "overview": "Chaoskampf (‘struggle against chaos’) is a recurring Ancient Near Eastern motif in which a storm or creator deity defeats a primordial sea-dragon or monster to establish cosmic order and kingship.",
+    "strata": [
+      {
+        "heading": "Mesopotamian & Canaanite Combat",
+        "detail": "Marduk splits Tiamat to construct the cosmos in Enûma Eliš; at Ugarit, Baal defeats Yam (Sea) and Lotan, a seven-headed serpent."
+      },
+      {
+        "heading": "Israelite Transformation",
+        "detail": "In Genesis 1, Tehom (cognate with Tiamat) is demoted from a rival goddess to inert deep water shaped by spoken command. Older combat imagery survives poetically in Psalms, Job, and Isaiah."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Tradition",
+        "Storm / Creator God",
+        "Chaos Adversary",
+        "Key Text"
+      ],
+      "rows": [
+        [
+          "Babylonian",
+          "Marduk",
+          "Tiamat",
+          "Enûma Eliš"
+        ],
+        [
+          "Ugaritic / Canaanite",
+          "Baal",
+          "Yam & Lotan (7-headed)",
+          "Baal Cycle (KTU 1.1–1.6)"
+        ],
+        [
+          "Hebrew Bible",
+          "YHWH",
+          "Leviathan, Rahab, Tehom",
+          "Ps 74:13–14, Job 41, Isa 27:1"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s01",
+        "label": "OT & ANE Context (01)"
+      },
+      {
+        "targetId": "s17",
+        "label": "Egyptian Apophis / Ra (17)"
+      },
+      {
+        "targetId": "s19",
+        "label": "Thor & Jörmungandr (19)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Enûma Eliš (trans. L.W. King)",
+        "The Baal Cycle (Mark S. Smith)",
+        "Psalm 74 & Job 38–41"
+      ],
+      "youtubeChannels": [
+        "Digital Hammurabi",
+        "ESOTERICA (Chaoskampf / Yahweh & Baal)"
+      ],
+      "archives": [
+        "Internet Sacred Text Archive (Akkadian/Ugaritic)",
+        "ETCSL (Oxford)"
+      ]
+    }
+  },
+  {
+    "id": "s03",
+    "num": "03",
+    "cluster": "I",
+    "clusterName": "ANE Foundations",
+    "title": "Greek & Comparative Mythology",
+    "subtitle": "Succession myths, Titans, culture-bringers, and flood arcs",
+    "era": "c. 800–400 BCE",
+    "languages": [
+      "Ancient Greek",
+      "Akkadian",
+      "Hebrew"
+    ],
+    "overview": "Eastern Mediterranean myths share structural motifs—generational succession wars, fallen Titans, Prometheus-like culture-bringers, and great floods—transmitted along Phoenician, Anatolian, and Aegean trade routes.",
+    "strata": [
+      {
+        "heading": "Titanomachy & the Watchers",
+        "detail": "Hesiod’s Theogony depicts rebellious divine beings defeated and chained beneath the earth in Tartarus, paralleling the binding of the Watchers in 1 Enoch."
+      },
+      {
+        "heading": "Forbidden Technology",
+        "detail": "Prometheus gifting fire to humanity mirrors Asael teaching metallurgy, weaponry, and arts to mortals in the Book of the Watchers."
+      },
+      {
+        "heading": "Flood Narratives",
+        "detail": "Utnapishtim (Gilgamesh XI), Noah (Genesis 6–9), and Deucalion (Greek) preserve a shared destruction-and-renewal narrative arc."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Motif",
+        "Mesopotamian / Levantine",
+        "Greek Parallel"
+      ],
+      "rows": [
+        [
+          "Bound Rebels",
+          "Watchers in the Abyss (1 Enoch)",
+          "Titans in Tartarus (Theogony)"
+        ],
+        [
+          "Culture Bringer",
+          "Asael / Watchers",
+          "Prometheus"
+        ],
+        [
+          "Great Flood",
+          "Utnapishtim / Noah",
+          "Deucalion & Pyrrha"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s06",
+        "label": "The Watchers & Nephilim (06)"
+      },
+      {
+        "targetId": "s12",
+        "label": "Hellenistic Syncretism & Tartarus (12)"
+      },
+      {
+        "targetId": "s20",
+        "label": "Neoplatonism & Mystery Cults (20)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Hesiod — Theogony & Works and Days",
+        "Epic of Gilgamesh (Tablet XI)",
+        "Apollodorus — Library"
+      ],
+      "youtubeChannels": [
+        "Overly Sarcastic Productions (Mythology)",
+        "Yale Courses — Ancient Greek History"
+      ],
+      "archives": [
+        "Perseus Digital Library",
+        "Project Gutenberg"
+      ]
+    }
+  },
+  {
+    "id": "s04",
+    "num": "04",
+    "cluster": "I",
+    "clusterName": "ANE Foundations",
+    "title": "Demons & Fallen Spirits",
+    "subtitle": "From wilderness spirits to Second Temple demonology",
+    "era": "c. 700 BCE–200 CE",
+    "languages": [
+      "Hebrew",
+      "Aramaic",
+      "Greek"
+    ],
+    "overview": "The Hebrew Bible rarely presents a unified dualistic ‘Satan vs. God’ hierarchy; systematic demonology crystallized in the Second Temple period by fusing wilderness spirits, Watcher legends, and Persian dualism.",
+    "strata": [
+      {
+        "heading": "Shedim, Azazel & Night-Demons",
+        "detail": "Leviticus 16 (scapegoat for Azazel), Deuteronomy 32:17 (shedim), and Isaiah 34:14 (Lilith) reflect wilderness and apotropaic concepts."
+      },
+      {
+        "heading": "Asmodeus & Raphael",
+        "detail": "In the Book of Tobit, demons act as afflictive spirits bound and driven away by ritual practice and angelic intervention."
+      },
+      {
+        "heading": "Enochic Origin Theory",
+        "detail": "1 Enoch 15:8–12 explains that when the Flood destroyed the physical bodies of the Nephilim, their disembodied spirits became the wandering demons afflicting humanity."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Entity / Category",
+        "Textual Witness",
+        "Role / Mechanism"
+      ],
+      "rows": [
+        [
+          "Azazel",
+          "Leviticus 16; 1 Enoch 10",
+          "Wilderness scapegoat rite; Watcher leader bound in desert"
+        ],
+        [
+          "Lilith / Shedim",
+          "Isa 34:14; Deut 32:17",
+          "Night-creature / foreign or wilderness spirits"
+        ],
+        [
+          "Asmodeus",
+          "Book of Tobit",
+          "Afflictive demon expelled via Raphael’s guidance"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s06",
+        "label": "The Watchers & Nephilim (06)"
+      },
+      {
+        "targetId": "s11",
+        "label": "Mesopotamian & Levantine Magic (11)"
+      },
+      {
+        "targetId": "s18",
+        "label": "Zoroastrianism & Persian Dualism (18)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Leviticus 16",
+        "Isaiah 34",
+        "Book of Tobit",
+        "1 Enoch 15"
+      ],
+      "youtubeChannels": [
+        "ESOTERICA (Origins of Satan, Azazel, Lilith)",
+        "ReligionForBreakfast"
+      ],
+      "archives": [
+        "Dictionary of Deities and Demons in the Bible (ref)",
+        "Early Jewish Writings"
+      ]
+    }
+  },
+  {
+    "id": "s05",
+    "num": "05",
+    "cluster": "II",
+    "clusterName": "Enoch & Second Temple",
+    "title": "Books of Enoch (1, 2, 3 Enoch)",
+    "subtitle": "Ethiopic, Slavonic, and Hebrew Enochic traditions",
+    "era": "3rd c. BCE–6th c. CE",
+    "languages": [
+      "Ge’ez",
+      "Aramaic",
+      "Slavonic",
+      "Hebrew"
+    ],
+    "overview": "There is no single ‘Book of Enoch.’ Three distinct works spanning roughly eight centuries belong to separate languages, communities, and theological eras.",
+    "strata": [
+      {
+        "heading": "1 Enoch (Ethiopic)",
+        "detail": "Composite Second Temple anthology comprising the Book of the Watchers, Book of Parables, Astronomical Book, Dream Visions, and Epistle of Enoch. Preserved completely in Ge’ez; Aramaic fragments found at Qumran."
+      },
+      {
+        "heading": "2 Enoch (Slavonic)",
+        "detail": "Preserved in Old Church Slavonic; describes Enoch’s ascent through seven heavens and cosmological secrets revealed to him."
+      },
+      {
+        "heading": "3 Enoch (Hebrew / Sefer Hekhalot)",
+        "detail": "Late antique Hebrew Hekhalot text in which Rabbi Ishmael ascends and learns how the human Enoch was transformed into the supreme angel Metatron."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Work",
+        "Language Preserved",
+        "Approx. Era",
+        "Core Sections / Focus"
+      ],
+      "rows": [
+        [
+          "1 Enoch (Ethiopic)",
+          "Ge’ez (Aramaic at Qumran)",
+          "3rd c. BCE–1st c. CE",
+          "Watchers, Parables, Astronomical Book, Dream Visions"
+        ],
+        [
+          "2 Enoch (Slavonic)",
+          "Old Church Slavonic",
+          "1st c. CE (debated)",
+          "Ascent through seven heavens; creation secrets"
+        ],
+        [
+          "3 Enoch (Hebrew)",
+          "Hebrew (Sefer Hekhalot)",
+          "5th–6th c. CE",
+          "Rabbi Ishmael’s vision; Enoch becomes Metatron"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s06",
+        "label": "The Watchers & Nephilim (06)"
+      },
+      {
+        "targetId": "s08",
+        "label": "Celestial Hierarchies & Merkabah (08)"
+      },
+      {
+        "targetId": "s16",
+        "label": "Canon Formation & Reception (16)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "1 Enoch (trans. R.H. Charles, 1917)",
+        "2 Enoch",
+        "3 Enoch (Odeberg)"
+      ],
+      "youtubeChannels": [
+        "ESOTERICA (1 Enoch / Metatron)",
+        "Let’s Talk Religion"
+      ],
+      "archives": [
+        "Internet Sacred Text Archive",
+        "Early Jewish Writings"
+      ]
+    }
+  },
+  {
+    "id": "s06",
+    "num": "06",
+    "cluster": "II",
+    "clusterName": "Enoch & Second Temple",
+    "title": "The Watchers & Nephilim",
+    "subtitle": "Mount Hermon oath, forbidden knowledge, and the pre-Flood world",
+    "era": "3rd c. BCE–1st c. CE",
+    "languages": [
+      "Aramaic",
+      "Ge’ez",
+      "Greek",
+      "Hebrew"
+    ],
+    "overview": "Expanding the four terse verses of Genesis 6:1–4, 1 Enoch 6–16 attributes the corruption of the pre-Flood world to a deliberate rebellion of angelic Watchers descending onto Mount Hermon.",
+    "strata": [
+      {
+        "heading": "Dual Leader Traditions",
+        "detail": "Semjaza leads the oath of descent and intermarriage with human women; Asael teaches forbidden arts (metallurgy, weaponry, cosmetics) and mirrors the desert scapegoat Azazel."
+      },
+      {
+        "heading": "Giants & New Testament Echo",
+        "detail": "The union produces the Nephilim (Giants), leading to violence and the Flood. Later explicitly cited in Jude 6, Jude 14–15, and 2 Peter 2:4 (using Greek tartaroo)."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Stage",
+        "Narrative Event",
+        "Textual Source"
+      ],
+      "rows": [
+        [
+          "1. Oath",
+          "Semjaza & 200 Watchers swear on Mount Hermon",
+          "1 Enoch 6"
+        ],
+        [
+          "2. Instruction",
+          "Asael reveals metallurgy, weapons & sorcery",
+          "1 Enoch 7–8"
+        ],
+        [
+          "3. Judgment",
+          "Flood wipes out Giants; Watchers bound until judgment",
+          "1 Enoch 10; Jubilees 5"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s03",
+        "label": "Greek Titanomachy & Prometheus (03)"
+      },
+      {
+        "targetId": "s04",
+        "label": "Demons & Fallen Spirits (04)"
+      },
+      {
+        "targetId": "s12",
+        "label": "Tartarus & Hellenistic Syncretism (12)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Genesis 6:1–4",
+        "1 Enoch 6–16",
+        "Jubilees 5",
+        "Epistle of Jude"
+      ],
+      "youtubeChannels": [
+        "ReligionForBreakfast (Nephilim/Watchers)",
+        "Dr. Michael Heiser (Divine Council)"
+      ],
+      "archives": [
+        "Internet Sacred Text Archive",
+        "Early Jewish Writings"
+      ]
+    }
+  },
+  {
+    "id": "s07",
+    "num": "07",
+    "cluster": "II",
+    "clusterName": "Enoch & Second Temple",
+    "title": "Gnosticism & The Archons",
+    "subtitle": "Demiurge, planetary rulers, and the Nag Hammadi corpus",
+    "era": "2nd–4th c. CE",
+    "languages": [
+      "Coptic",
+      "Greek"
+    ],
+    "overview": "Emerging across Egypt and the Levant in the 2nd century CE, many Gnostic texts inverted Genesis—reinterpreting the material cosmos as a flawed prison crafted by an ignorant lower creator (Demiurge / Yaldabaoth) and his planetary Archons.",
+    "strata": [
+      {
+        "heading": "Pleroma vs. Material Cosmos",
+        "detail": "Human sparks of divine light originate from the transcendent Pleroma (‘fullness’) and become trapped in matter."
+      },
+      {
+        "heading": "Knowledge (Gnosis) as Escape",
+        "detail": "Liberation requires esoteric insight—often ritualized as password-like ascents—to bypass the Archons guarding the planetary spheres."
+      },
+      {
+        "heading": "Nag Hammadi Discovery (1945)",
+        "detail": "Coptic codices recovered in Upper Egypt preserved primary Gnostic writings previously known mostly through hostile heresiologists like Irenaeus."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Concept",
+        "Mainstream Reading",
+        "Sethian Gnostic Reading"
+      ],
+      "rows": [
+        [
+          "Creator Deity",
+          "Supreme righteous God",
+          "Ignorant Demiurge (Yaldabaoth)"
+        ],
+        [
+          "Genesis Serpent",
+          "Deceiver bringing the Fall",
+          "Revealer of saving gnosis"
+        ],
+        [
+          "Salvation Path",
+          "Covenant faithfulness / faith",
+          "Awakening divine spark via gnosis"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s08",
+        "label": "Celestial Ascents & Gatekeepers (08)"
+      },
+      {
+        "targetId": "s14",
+        "label": "Alchemy & Hermetic Tradition (14)"
+      },
+      {
+        "targetId": "s20",
+        "label": "Neoplatonism & Mystery Cults (20)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Apocryphon of John",
+        "Hypostasis of the Archons",
+        "Gospel of Thomas",
+        "Irenaeus — Against Heresies"
+      ],
+      "youtubeChannels": [
+        "ESOTERICA (Gnosticism series)",
+        "Let’s Talk Religion"
+      ],
+      "archives": [
+        "Gnosis.org (Nag Hammadi Library)"
+      ]
+    }
+  },
+  {
+    "id": "s08",
+    "num": "08",
+    "cluster": "II",
+    "clusterName": "Enoch & Second Temple",
+    "title": "Celestial Hierarchies & Merkabah",
+    "subtitle": "Throne-chariot visions, Hekhalot palaces, and nine angelic orders",
+    "era": "6th c. BCE–6th c. CE",
+    "languages": [
+      "Hebrew",
+      "Greek"
+    ],
+    "overview": "Throne-chariot mysticism (Merkabah) begins with prophetic visions of God’s mobile throne and evolves through Enochic ascents, Hekhalot palace texts, and later Christian angelology.",
+    "strata": [
+      {
+        "heading": "Biblical Core",
+        "detail": "Isaiah 6 introduces six-winged Seraphim; Ezekiel 1 and 10 describe four-faced Cherubim and interlocking, eye-covered wheels (Ophanim / Galgalim)."
+      },
+      {
+        "heading": "Hekhalot Literature",
+        "detail": "Early Jewish mystics described ascending through seven heavenly palaces (hekhalot) past angelic gatekeepers using hymns and divine names."
+      },
+      {
+        "heading": "Pseudo-Dionysius (5th–6th c. CE)",
+        "detail": "Synthesized scattered biblical titles into the classic nine-order Christian hierarchy across three triads."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Triad",
+        "Orders",
+        "Primary Function"
+      ],
+      "rows": [
+        [
+          "First (Highest)",
+          "Seraphim, Cherubim, Thrones",
+          "Immediate contemplation of the Divine"
+        ],
+        [
+          "Second",
+          "Dominions, Virtues, Powers",
+          "Cosmic governance and order"
+        ],
+        [
+          "Third",
+          "Principalities, Archangels, Angels",
+          "Messengers and guardians of nations/humans"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s05",
+        "label": "3 Enoch & Metatron (05)"
+      },
+      {
+        "targetId": "s13",
+        "label": "Kabbalah & Jewish Mysticism (13)"
+      },
+      {
+        "targetId": "s20",
+        "label": "Neoplatonic Emanation (20)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Ezekiel 1 & 10",
+        "Isaiah 6",
+        "3 Enoch",
+        "Pseudo-Dionysius — Celestial Hierarchy"
+      ],
+      "youtubeChannels": [
+        "ESOTERICA (Merkabah / Hekhalot)",
+        "Let’s Talk Religion"
+      ],
+      "archives": [
+        "Christian Classics Ethereal Library (CCEL)",
+        "Sefaria"
+      ]
+    }
+  },
+  {
+    "id": "s09",
+    "num": "09",
+    "cluster": "II",
+    "clusterName": "Enoch & Second Temple",
+    "title": "Dead Sea Scrolls & Qumran",
+    "subtitle": "Early manuscripts, sectarian dualism, and textual fluidity",
+    "era": "3rd c. BCE–1st c. CE",
+    "languages": [
+      "Hebrew",
+      "Aramaic",
+      "Greek"
+    ],
+    "overview": "Recovered between 1947 and 1956 near the Dead Sea, the Qumran manuscripts preserve the earliest Hebrew and Aramaic witnesses to biblical books alongside sectarian rules and apocrypha like 1 Enoch and Jubilees.",
+    "strata": [
+      {
+        "heading": "Dualistic Worldview",
+        "detail": "Texts such as the Community Rule (1QS) and War Scroll (1QM) frame cosmic history as a struggle between the ‘Sons of Light’ and the ‘Sons of Darkness.’"
+      },
+      {
+        "heading": "Textual Plurality",
+        "detail": "Qumran demonstrated that scripture circulated in multiple fluid textual editions prior to the standardization of the Masoretic Text."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Scroll",
+        "Siglum",
+        "Core Content"
+      ],
+      "rows": [
+        [
+          "Community Rule",
+          "1QS",
+          "Initiation, discipline, Two Spirits dualism"
+        ],
+        [
+          "War Scroll",
+          "1QM",
+          "Eschatological war of Sons of Light vs. Darkness"
+        ],
+        [
+          "Aramaic Enoch",
+          "4Q201–212",
+          "Earliest fragments of 1 Enoch"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s01",
+        "label": "OT Textual Strata (01)"
+      },
+      {
+        "targetId": "s05",
+        "label": "Books of Enoch (05)"
+      },
+      {
+        "targetId": "s18",
+        "label": "Zoroastrian Dualism (18)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "1QS (Community Rule)",
+        "1QM (War Scroll)",
+        "4Q Enoch fragments"
+      ],
+      "youtubeChannels": [
+        "University of Chicago / Oriental Institute",
+        "Biblical Archaeology Society"
+      ],
+      "archives": [
+        "Leon Levy Dead Sea Scrolls Digital Library"
+      ]
+    }
+  },
+  {
+    "id": "s10",
+    "num": "10",
+    "cluster": "II",
+    "clusterName": "Enoch & Second Temple",
+    "title": "Intertestamental & Apocalyptic Literature",
+    "subtitle": "Unveiling history through beasts, tours, and final judgment",
+    "era": "2nd c. BCE–1st c. CE",
+    "languages": [
+      "Hebrew",
+      "Aramaic",
+      "Greek",
+      "Ethiopic"
+    ],
+    "overview": "Between the Babylonian exile and the late 1st century CE, apocalyptic writing (‘unveiling’) emerged as crisis and resistance literature deploying symbolic beasts, heavenly tours, and final-judgment timelines.",
+    "strata": [
+      {
+        "heading": "Key Works",
+        "detail": "Includes Daniel 7–12, the Book of Jubilees (introducing Mastema as chief accuser), Testaments of the Twelve Patriarchs, 4 Ezra, and Revelation."
+      },
+      {
+        "heading": "Theological Shift",
+        "detail": "Reward and justice shift from present-world covenant prosperity toward cosmic resurrection and judgment beyond death."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Trait",
+        "Classical Prophecy",
+        "Apocalyptic Literature"
+      ],
+      "rows": [
+        [
+          "Time Horizon",
+          "Within current historical politics",
+          "End of the present cosmic age"
+        ],
+        [
+          "Medium",
+          "Oral oracle & direct speech",
+          "Symbolic visions & angelic interpreters"
+        ],
+        [
+          "Resolution",
+          "Repentance restores the nation",
+          "Cosmic judgment & resurrection"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s05",
+        "label": "Books of Enoch (05)"
+      },
+      {
+        "targetId": "s09",
+        "label": "Dead Sea Scrolls (09)"
+      },
+      {
+        "targetId": "s18",
+        "label": "Zoroastrian Frashokereti (18)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Daniel 7–12",
+        "Book of Jubilees",
+        "4 Ezra",
+        "Book of Revelation"
+      ],
+      "youtubeChannels": [
+        "Yale Courses — New Testament History (Dale Martin)"
+      ],
+      "archives": [
+        "Early Jewish Writings (Pseudepigrapha)",
+        "Sefaria"
+      ]
+    }
+  },
+  {
+    "id": "s11",
+    "num": "11",
+    "cluster": "II",
+    "clusterName": "Enoch & Second Temple",
+    "title": "Mesopotamian & Levantine Magic",
+    "subtitle": "Apotropaic rituals, Pazuzu plaques, and incantation bowls",
+    "era": "c. 1500 BCE–700 CE",
+    "languages": [
+      "Akkadian",
+      "Aramaic",
+      "Syriac",
+      "Hebrew"
+    ],
+    "overview": "Temple theology captures only the elite layer of ancient religion. Household archaeology uncovers practical, protective (apotropaic) rituals designed to repel disease-bringing demons, ghosts, and curses.",
+    "strata": [
+      {
+        "heading": "Maqlû & Šurpu",
+        "detail": "Babylonian burning and incantation series performed to dissolve witchcraft and purify afflicted persons."
+      },
+      {
+        "heading": "Pazuzu Plaques",
+        "detail": "Wind-demon amulets worn to repel Lamashtu, a demoness blamed for infant mortality and illness."
+      },
+      {
+        "heading": "Aramaic Incantation Bowls",
+        "detail": "Late antique ceramic bowls inscribed with spiral spells and buried upside-down beneath thresholds to trap intrusive spirits."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Artifact / Series",
+        "Region / Era",
+        "Primary Function"
+      ],
+      "rows": [
+        [
+          "Maqlû / Šurpu",
+          "Assyria / Babylonia",
+          "Anti-witchcraft & purification rituals"
+        ],
+        [
+          "Pazuzu Amulets",
+          "Neo-Assyrian",
+          "Repelling Lamashtu from mothers/infants"
+        ],
+        [
+          "Incantation Bowls",
+          "Sassanian Mesopotamia",
+          "Trapping household demons beneath floors"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s04",
+        "label": "Demons & Fallen Spirits (04)"
+      },
+      {
+        "targetId": "s16",
+        "label": "Later Grimoire Reception (16)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Maqlû (Tzvi Abusch)",
+        "Šurpu",
+        "Nippur Incantation Bowl corpus"
+      ],
+      "youtubeChannels": [
+        "Digital Hammurabi",
+        "ESOTERICA (Incantation Bowls)"
+      ],
+      "archives": [
+        "British Museum Collection Online",
+        "Penn Museum Collections"
+      ]
+    }
+  },
+  {
+    "id": "s12",
+    "num": "12",
+    "cluster": "II",
+    "clusterName": "Enoch & Second Temple",
+    "title": "Hellenistic Syncretism & Tartarus",
+    "subtitle": "How the Septuagint bridged Hebrew Sheol and Greek Hades",
+    "era": "3rd c. BCE–2nd c. CE",
+    "languages": [
+      "Hebrew",
+      "Ancient Greek"
+    ],
+    "overview": "Translating the Hebrew scriptures into Greek (the Septuagint / LXX) fused Near Eastern underworld imagery with classical Greek geography of the dead.",
+    "strata": [
+      {
+        "heading": "Lexical Mapping",
+        "detail": "Hebrew Sheol (shadowy pit) was translated as Hades; the Valley of Hinnom (Ge-Hinnom) became Gehenna; the Enochic prison of rebellious Watchers merged with Greek Tartarus."
+      },
+      {
+        "heading": "New Testament Synthesis",
+        "detail": "2 Peter 2:4 uses the rare verb tartaroo (‘to cast into Tartarus’) specifically for the fallen angels of Genesis 6 and 1 Enoch."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Hebrew / Enochic Term",
+        "Greek Rendering",
+        "Core Connotation"
+      ],
+      "rows": [
+        [
+          "Sheol",
+          "Hades",
+          "Neutral shadowy abode of the dead"
+        ],
+        [
+          "Ge-Hinnom",
+          "Gehenna",
+          "Place of fiery eschatological judgment"
+        ],
+        [
+          "Abyss of Watchers",
+          "Tartarus",
+          "Deep prison of fallen divine beings"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s03",
+        "label": "Greek Mythology (03)"
+      },
+      {
+        "targetId": "s06",
+        "label": "The Watchers & Nephilim (06)"
+      },
+      {
+        "targetId": "s17",
+        "label": "Egyptian Duat & Judgment (17)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Septuagint (NETS)",
+        "1 Enoch 18–22",
+        "2 Peter 2:4"
+      ],
+      "youtubeChannels": [
+        "ReligionForBreakfast (History of Hell / Sheol / Gehenna)"
+      ],
+      "archives": [
+        "NETS (New English Translation of the Septuagint PDF)"
+      ]
+    }
+  },
+  {
+    "id": "s13",
+    "num": "13",
+    "cluster": "III",
+    "clusterName": "Esoteric & Reception",
+    "title": "Kabbalah & Jewish Mysticism",
+    "subtitle": "Ein Sof, the ten Sefirot, and Lurianic cosmology",
+    "era": "12th–17th c. CE",
+    "languages": [
+      "Hebrew",
+      "Aramaic"
+    ],
+    "overview": "Medieval Jewish mysticism—crystallizing in 12th–13th century Provence and Spain—transformed older Merkabah ascent lore into a symbolic map of divine emanation.",
+    "strata": [
+      {
+        "heading": "Ein Sof & the Sefirot",
+        "detail": "The infinite, unknowable divine source (Ein Sof) manifests through ten interconnected attributes arranged as the Tree of Life."
+      },
+      {
+        "heading": "Core Texts",
+        "detail": "Sefer Yetzirah (Book of Formation), Sefer ha-Bahir, and the Zohar (13th c.)."
+      },
+      {
+        "heading": "Lurianic Shift (16th c.)",
+        "detail": "Isaac Luria introduced Tzimtzum (divine contraction), Shevirat ha-Kelim (shattering of the vessels), and Tikkun (reparation of the cosmos)."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Phase",
+        "Primary Text / Thinker",
+        "Central Concept"
+      ],
+      "rows": [
+        [
+          "Early Proto-Kabbalah",
+          "Sefer Yetzirah",
+          "32 paths of wisdom (10 Sefirot + 22 letters)"
+        ],
+        [
+          "Classical / Medieval",
+          "The Zohar",
+          "Symbolic midrash & Sefirotic dynamics"
+        ],
+        [
+          "Lurianic (Safed)",
+          "Isaac Luria",
+          "Tzimtzum, Shattering of Vessels, Tikkun"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s08",
+        "label": "Merkabah & Hekhalot (08)"
+      },
+      {
+        "targetId": "s20",
+        "label": "Neoplatonic Emanation (20)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Sefer Yetzirah",
+        "The Zohar (Pritzker Edition reference)"
+      ],
+      "youtubeChannels": [
+        "ESOTERICA (Kabbalah series)",
+        "Let’s Talk Religion"
+      ],
+      "archives": [
+        "Internet Sacred Text Archive",
+        "Sefaria"
+      ]
+    }
+  },
+  {
+    "id": "s14",
+    "num": "14",
+    "cluster": "III",
+    "clusterName": "Esoteric & Reception",
+    "title": "Alchemy & Hermetic Tradition",
+    "subtitle": "Greco-Egyptian synthesis and the Magnum Opus",
+    "era": "1st–17th c. CE",
+    "languages": [
+      "Greek",
+      "Arabic",
+      "Latin"
+    ],
+    "overview": "Originating in Greco-Roman Egypt, Hermeticism merged Greek philosophy with Egyptian temple lore, pairing theoretical cosmology with practical metallurgical and spiritual transformation (alchemy).",
+    "strata": [
+      {
+        "heading": "Corpus Hermeticum & Emerald Tablet",
+        "detail": "Philosophical dialogues and the famous aphorism ‘As above, so below’ link celestial macrocosm with terrestrial microcosm."
+      },
+      {
+        "heading": "Great Work (Magnum Opus)",
+        "detail": "Symbolic and laboratory stages of purification and synthesis: nigredo (blackening), albedo (whitening), citrinitas (yellowing), and rubedo (reddening)."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Stage",
+        "Latin Name",
+        "Symbolic Meaning"
+      ],
+      "rows": [
+        [
+          "1. Blackening",
+          "Nigredo",
+          "Decomposition & breakdown of raw matter"
+        ],
+        [
+          "2. Whitening",
+          "Albedo",
+          "Purification & washing away impurities"
+        ],
+        [
+          "3. Yellowing",
+          "Citrinitas",
+          "Transmutation & solar awakening"
+        ],
+        [
+          "4. Reddening",
+          "Rubedo",
+          "Integration & completion of the work"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s07",
+        "label": "Gnosticism & The Archons (07)"
+      },
+      {
+        "targetId": "s17",
+        "label": "Egyptian Temple Lore (17)"
+      },
+      {
+        "targetId": "s20",
+        "label": "Neoplatonism (20)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Corpus Hermeticum (Mead / Copenhaver)",
+        "Emerald Tablet",
+        "Zosimos of Panopolis"
+      ],
+      "youtubeChannels": [
+        "ESOTERICA (Alchemy & Hermeticism)",
+        "Let’s Talk Religion"
+      ],
+      "archives": [
+        "The Alchemy Web Site (levity.com/alchemy)"
+      ]
+    }
+  },
+  {
+    "id": "s15",
+    "num": "15",
+    "cluster": "III",
+    "clusterName": "Esoteric & Reception",
+    "title": "Tolkien & Mythopoeia",
+    "subtitle": "Modern sub-creation bridging biblical and Norse epic",
+    "era": "20th c. CE",
+    "languages": [
+      "English",
+      "Old Norse",
+      "Finnish",
+      "Old English"
+    ],
+    "overview": "J.R.R. Tolkien fused Catholic sub-creation theology with Old Norse, Finnish (Kalevala), and Anglo-Saxon epic structure to build a cohesive modern legendarium rooted in philology.",
+    "strata": [
+      {
+        "heading": "Ainulindalë",
+        "detail": "Creation as cosmic music (Eru Ilúvatar and the Ainur) echoes angelic choirs until Melkor introduces willful discord."
+      },
+      {
+        "heading": "Norse & Biblical Blending",
+        "detail": "Gandalf recalls Odin the wanderer; Morgoth and Sauron mirror fallen-angel hubris; dwarven names are lifted directly from the Old Norse Völuspá."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Tolkien Element",
+        "Norse / Northern Source",
+        "Biblical / Enochic Echo"
+      ],
+      "rows": [
+        [
+          "Ainur / Valar",
+          "Æsir & Vanir pantheon",
+          "Angelic host & divine council"
+        ],
+        [
+          "Melkor / Morgoth",
+          "Loki / chaos forces",
+          "Fallen watcher / proud rebel"
+        ],
+        [
+          "Dwarven names",
+          "Dvergatal (Völuspá)",
+          "Master craftsmen motif"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s19",
+        "label": "Norse & Germanic Mythology (19)"
+      },
+      {
+        "targetId": "s06",
+        "label": "Fallen Watchers Motif (06)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "The Silmarillion",
+        "On Fairy-Stories (essay)",
+        "Letters of J.R.R. Tolkien"
+      ],
+      "youtubeChannels": [
+        "The Tolkien Professor (Corey Olsen)",
+        "In Deep Geek",
+        "Nerd of the Rings"
+      ],
+      "archives": [
+        "Tolkien Estate archive references"
+      ]
+    }
+  },
+  {
+    "id": "s16",
+    "num": "16",
+    "cluster": "III",
+    "clusterName": "Esoteric & Reception",
+    "title": "Canon Formation & Reception",
+    "subtitle": "Why 1 Enoch is scripture in Ethiopia and excluded in the West",
+    "era": "1st–16th c. CE",
+    "languages": [
+      "Hebrew",
+      "Greek",
+      "Latin",
+      "Ge’ez"
+    ],
+    "overview": "Different religious communities drew the boundary between ‘scripture’ and ‘outside books’ along separate historical lines—explaining why 1 Enoch and Jubilees are canonical in Ethiopia yet omitted from Western Bibles.",
+    "strata": [
+      {
+        "heading": "Three Divergent Canons",
+        "detail": "Rabbinic Judaism and Protestantism rely on the Masoretic Text; Catholic and Eastern Orthodox canons draw on the broader Greek Septuagint; the Ethiopian Orthodox Tewahedo Church preserves an 81-book broader canon including 1 Enoch and Jubilees."
+      },
+      {
+        "heading": "Later Esoteric Reception",
+        "detail": "Excluded ancient motifs migrated into Midrash, Church Fathers commentary, and Renaissance grimoires such as the Key of Solomon."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Tradition",
+        "Base Text",
+        "Tobit / Maccabees",
+        "1 Enoch & Jubilees"
+      ],
+      "rows": [
+        [
+          "Rabbinic / Protestant",
+          "Masoretic Text (MT)",
+          "Excluded (Apocrypha)",
+          "Excluded"
+        ],
+        [
+          "Catholic / Eastern Orthodox",
+          "Septuagint (LXX)",
+          "Canonical (Deuterocanon)",
+          "Excluded"
+        ],
+        [
+          "Ethiopian Orthodox Tewahedo",
+          "Ge’ez Broader Canon",
+          "Canonical",
+          "Canonical"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s05",
+        "label": "Books of Enoch (05)"
+      },
+      {
+        "targetId": "s11",
+        "label": "Mesopotamian & Levantine Magic (11)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Ethiopian Orthodox canon lists",
+        "Key of Solomon (Esoteric Archives)"
+      ],
+      "youtubeChannels": [
+        "ReligionForBreakfast (How the Bible Was Made)",
+        "UsefulCharts (Biblical Canon)"
+      ],
+      "archives": [
+        "Esoteric Archives / Twilit Grotto"
+      ]
+    }
+  },
+  {
+    "id": "s17",
+    "num": "17",
+    "cluster": "IV",
+    "clusterName": "Comparative Bridges",
+    "title": "Egyptian Cosmology & the Duat",
+    "subtitle": "Ma’at, Apophis, and the weighing of the heart",
+    "era": "c. 2400–500 BCE",
+    "languages": [
+      "Egyptian (Hieroglyphic/Hieratic)"
+    ],
+    "overview": "Egypt served as the southern cultural neighbor to ancient Israel—contributing enduring motifs of cosmic order (Ma’at), underworld judgment, and chaos-serpents opposing creation.",
+    "strata": [
+      {
+        "heading": "Ma’at vs. Isfet",
+        "detail": "Cosmic truth, balance, and order are perpetually threatened by the chaos-serpent Apophis (Apep) during Ra’s nightly voyage through the Duat."
+      },
+      {
+        "heading": "Weighing of the Heart",
+        "detail": "Book of the Dead Spell 125 evaluates moral integrity before Osiris and Anubis, with Ammit devouring the unrighteous heart."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Motif",
+        "Egyptian Term",
+        "Comparative Parallel"
+      ],
+      "rows": [
+        [
+          "Cosmic Order",
+          "Ma’at",
+          "Hebrew cosmic justice / order"
+        ],
+        [
+          "Chaos Serpent",
+          "Apophis (Apep)",
+          "Tiamat / Leviathan / Lotan"
+        ],
+        [
+          "Post-mortem Audit",
+          "Weighing of the Heart",
+          "Second Temple judgment imagery"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s02",
+        "label": "Chaoskampf (02)"
+      },
+      {
+        "targetId": "s12",
+        "label": "Sheol / Hades / Tartarus (12)"
+      },
+      {
+        "targetId": "s14",
+        "label": "Hermetic & Alchemical Roots (14)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Egyptian Book of the Dead (Papyrus of Ani)",
+        "Amduat",
+        "Pyramid Texts"
+      ],
+      "youtubeChannels": [
+        "World History Encyclopedia",
+        "Let’s Talk Religion"
+      ],
+      "archives": [
+        "Internet Sacred Text Archive (Budge PDF)"
+      ]
+    }
+  },
+  {
+    "id": "s18",
+    "num": "18",
+    "cluster": "IV",
+    "clusterName": "Comparative Bridges",
+    "title": "Zoroastrianism & Persian Dualism",
+    "subtitle": "Cosmic dualism, angels, resurrection, and Frashokereti",
+    "era": "c. 1000–330 BCE",
+    "languages": [
+      "Avestan",
+      "Middle Persian (Pahlavi)"
+    ],
+    "overview": "Two centuries of Achaemenid Persian rule introduced pronounced ethical dualism, a final cosmic battle, bodily resurrection, and structured angel/demon hierarchies into post-exilic Judaism.",
+    "strata": [
+      {
+        "heading": "Ahura Mazda vs. Angra Mainyu",
+        "detail": "The Wise Lord (truth/order) stands opposed by the Destructive Spirit (deceit/chaos), mediated by the Amesha Spentas and Daevas."
+      },
+      {
+        "heading": "Frashokereti",
+        "detail": "The final renovation of the cosmos featuring resurrection of the dead, purification through molten metal, and restoration of harmony."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Concept",
+        "Zoroastrianism",
+        "Second Temple Judaism"
+      ],
+      "rows": [
+        [
+          "Cosmic Dualism",
+          "Ahura Mazda vs. Angra Mainyu",
+          "Sons of Light vs. Darkness (1QM)"
+        ],
+        [
+          "End Times",
+          "Frashokereti (renovation)",
+          "Resurrection & final judgment"
+        ],
+        [
+          "Divine Agents",
+          "Amesha Spentas / Daevas",
+          "Archangels / hostile spirits"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s04",
+        "label": "Demons & Fallen Spirits (04)"
+      },
+      {
+        "targetId": "s09",
+        "label": "Dead Sea Scrolls Dualism (09)"
+      },
+      {
+        "targetId": "s10",
+        "label": "Intertestamental Apocalypse (10)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "The Gathas (Avesta)",
+        "Bundahishn"
+      ],
+      "youtubeChannels": [
+        "Let’s Talk Religion (Zoroastrianism)",
+        "ReligionForBreakfast"
+      ],
+      "archives": [
+        "Avesta.org (free HTML/PDF translations)"
+      ]
+    }
+  },
+  {
+    "id": "s19",
+    "num": "19",
+    "cluster": "IV",
+    "clusterName": "Comparative Bridges",
+    "title": "Norse & Germanic Mythology",
+    "subtitle": "Yggdrasil, Ragnarök, and northern Chaoskampf",
+    "era": "c. 9th–13th c. CE (recorded)",
+    "languages": [
+      "Old Norse"
+    ],
+    "overview": "Preserved primarily in 13th-century Icelandic manuscripts, Norse myth offers a stark northern counterpart to Chaoskampf and apocalyptic renewal—and directly shapes Tolkien’s legendarium.",
+    "strata": [
+      {
+        "heading": "World Tree (Yggdrasil)",
+        "detail": "Nine interconnected worlds anchored above cosmic waters and gnawed at the roots by the dragon Níðhöggr."
+      },
+      {
+        "heading": "Ragnarök",
+        "detail": "Thor’s final battle against Jörmungandr (the World Serpent) echoes classic storm-god vs. chaos-serpent combat, culminating in fire, flood, and rebirth."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Motif",
+        "Norse Expression",
+        "ANE / Biblical Parallel"
+      ],
+      "rows": [
+        [
+          "Storm God vs. Serpent",
+          "Thor vs. Jörmungandr",
+          "Baal vs. Lotan / YHWH vs. Leviathan"
+        ],
+        [
+          "Cosmic Cataclysm",
+          "Ragnarök",
+          "Apocalyptic end-of-age renewal"
+        ],
+        [
+          "Dwarves & Elves",
+          "Dvergatal / Völuspá",
+          "Direct source for Tolkien’s legendarium"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s02",
+        "label": "Chaoskampf (02)"
+      },
+      {
+        "targetId": "s15",
+        "label": "Tolkien & Mythopoeia (15)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Poetic Edda (Völuspá)",
+        "Prose Edda (Snorri Sturluson)"
+      ],
+      "youtubeChannels": [
+        "Dr. Jackson Crawford (Old Norse & Myth)"
+      ],
+      "archives": [
+        "Internet Sacred Text Archive (Bellows)",
+        "Project Gutenberg"
+      ]
+    }
+  },
+  {
+    "id": "s20",
+    "num": "20",
+    "cluster": "IV",
+    "clusterName": "Comparative Bridges",
+    "title": "Neoplatonism & Mystery Cults",
+    "subtitle": "Emanation, theurgy, and Eleusinian/Orphic descent",
+    "era": "3rd–6th c. CE (roots earlier)",
+    "languages": [
+      "Ancient Greek",
+      "Latin"
+    ],
+    "overview": "Neoplatonism supplied the shared philosophical skeleton connecting Greek myth, Gnosticism, early Christian theology, Hermetic Alchemy, and medieval Kabbalah.",
+    "strata": [
+      {
+        "heading": "Emanation Chain",
+        "detail": "Plotinus articulated reality flowing downward from the ineffable One to Nous (Divine Intellect), World Soul, and the material cosmos."
+      },
+      {
+        "heading": "Theurgy & Mystery Cults",
+        "detail": "Iamblichus championed ritual ascent (theurgy), while Eleusinian (Persephone) and Orphic mystery traditions offered initiates symbolic rebirth and safe passage after death."
+      }
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Level / Figure",
+        "Core Concept",
+        "Downstream Influence"
+      ],
+      "rows": [
+        [
+          "The One (Plotinus)",
+          "Transcendent, ineffable source",
+          "Ein Sof (Kabbalah) / Pleroma"
+        ],
+        [
+          "Nous & World Soul",
+          "Intelligible patterns mediating matter",
+          "Christian Logos & angelic hierarchies"
+        ],
+        [
+          "Theurgy (Iamblichus)",
+          "Ritual alignment with divine powers",
+          "Hermeticism & Renaissance magic"
+        ]
+      ]
+    },
+    "echoes": [
+      {
+        "targetId": "s07",
+        "label": "Gnosticism & The Archons (07)"
+      },
+      {
+        "targetId": "s08",
+        "label": "Celestial Hierarchies (08)"
+      },
+      {
+        "targetId": "s13",
+        "label": "Kabbalah & Jewish Mysticism (13)"
+      },
+      {
+        "targetId": "s14",
+        "label": "Alchemy & Hermeticism (14)"
+      }
+    ],
+    "resources": {
+      "primaryTexts": [
+        "Plotinus — The Enneads",
+        "Iamblichus — On the Mysteries"
+      ],
+      "youtubeChannels": [
+        "ESOTERICA (Neoplatonism & Theurgy)",
+        "Overly Sarcastic Productions (Eleusinian Mysteries)"
+      ],
+      "archives": [
+        "MIT Internet Classics Archive",
+        "Internet Sacred Text Archive"
+      ]
+    }
+  }
+]

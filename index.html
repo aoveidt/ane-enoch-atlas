@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An editorial reference archive organizing twenty curated domains across the Ancient Near East, Enochic and Second Temple literature, esoteric reception, and comparative mythology.">
+  <title>Ancient Near East, Enoch &amp; Mythology Atlas</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Editorial masthead -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <p class="masthead-eyebrow">Editorial Reference Archive · Clusters I–IV · Twenty Curated Domains</p>
+      <p class="masthead-title">Ancient Near East, Enoch &amp; Mythology Atlas</p>
+    </div>
+  </header>
+
+  <!-- Mobile sticky bar (< 768px): toggles #sidebar drawer and displays active domain -->
+  <nav class="mobile-bar" aria-label="Domain switcher">
+    <button
+      type="button"
+      id="mobile-domains-btn"
+      class="mobile-domains-btn"
+      aria-expanded="false"
+      aria-controls="sidebar"
+    >← Domains</button>
+    <span id="mobile-active-label" class="mobile-active-label">Select a domain</span>
+  </nav>
+
+  <!-- Two-pane editorial split layout: #sidebar (index) + #reader (active domain) -->
+  <div class="atlas-layout">
+    <!-- Left navigation pane: search input + cluster/domain list rendered by app.js -->
+    <aside id="sidebar" class="sidebar" aria-label="Atlas Domains">
+      <div class="sidebar-search">
+        <label for="domain-search" class="sr-only">Filter domains</label>
+        <input
+          type="search"
+          id="domain-search"
+          class="domain-search"
+          placeholder="Filter domains, eras, or languages…"
+          autocomplete="off"
+          spellcheck="false"
+        >
+      </div>
+      <!-- Populated dynamically from data/subjects.json (Clusters I–IV, domains 01–20) -->
+      <nav id="domain-nav" class="domain-nav" aria-label="Atlas domains index"></nav>
+    </aside>
+
+    <!-- Right reading pane: active subject card + previous/next pager -->
+    <main id="reader" class="reader" aria-live="polite" tabindex="-1">
+      <article id="subject-view" class="subject-view">
+        <div class="state-message" role="status">
+          <p>Loading atlas archive…</p>
+        </div>
+      </article>
+
+      <!-- Previous / Next domain navigation rendered by app.js -->
+      <nav id="subject-pager" class="subject-pager" aria-label="Adjacent domains"></nav>
+
+      <noscript>
+        <div class="state-message" role="alert">
+          <p>JavaScript is required to load and browse the twenty domains in this archive.</p>
+        </div>
+      </noscript>
+    </main>
+  </div>
+
+  <!-- Archive footer -->
+  <footer class="site-footer">
+    <p>Ancient Near East, Enoch &amp; Mythology Atlas · Editorial Reference Archive · Formatted for screen and print-friendly reading.</p>
+  </footer>
+</body>
+</html>
